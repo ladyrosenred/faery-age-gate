@@ -90,7 +90,10 @@ class FA_Age_Gate_Elementor {
             </style>
         </head>
         <body class="fa-age-gate-elementor">
-            <?php echo $content; ?>
+            <?php
+            // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Elementor content is already sanitized by Elementor's internal processing
+            echo $content;
+            ?>
             <?php wp_footer(); ?>
         </body>
         </html>

@@ -73,6 +73,9 @@ class FA_Age_Gate {
 
         $action = sanitize_text_field( $_POST['fa_age_gate_action'] );
         $redirect_url = isset( $_POST['fa_redirect_url'] ) ? esc_url_raw( $_POST['fa_redirect_url'] ) : home_url();
+        
+        // Biztonsági ellenőrzés: csak saját domain-re redirect
+        $redirect_url = wp_validate_redirect( $redirect_url, home_url() );
 
         if ( 'confirm' === $action ) {
             // Elmúltam 18 - cookie beállítása
@@ -88,6 +91,8 @@ class FA_Age_Gate {
             if ( empty( $redirect_deny ) ) {
                 $redirect_deny = home_url();
             }
+            // Biztonsági ellenőrzés a deny redirect-nél is
+            $redirect_deny = wp_validate_redirect( $redirect_deny, home_url() );
             wp_safe_redirect( $redirect_deny );
             exit;
         }
@@ -136,11 +141,14 @@ class FA_Age_Gate {
     }
 
     /**
-     * Aktuális URL lekérése
+     * Aktuális URL lekérése (biztonságos módon)
      */
     private function get_current_url() {
-        $protocol = is_ssl() ? 'https://' : 'http://';
-        return $protocol . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI'];
+        global $wp;
+        if ( isset( $wp->request ) ) {
+            return home_url( add_query_arg( array(), $wp->request ) );
+        }
+        return home_url();
     }
 
     /**
