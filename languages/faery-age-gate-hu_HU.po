@@ -1,0 +1,281 @@
+# Faery Age Gate - Hungarian Translation
+# Copyright (C) 2024 Web in Spiration
+# This file is distributed under the GPL v2 or later.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Faery Age Gate 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-01 00:00+0000\n"
+"PO-Revision-Date: 2024-01-01 00:00+0000\n"
+"Last-Translator: Web in Spiration\n"
+"Language-Team: Hungarian\n"
+"Language: hu_HU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: includes/class-settings.php
+msgid "Age-restricted content"
+msgstr "Korhatáros tartalom"
+
+#: includes/class-settings.php
+msgid "To view this content, you must verify that you are at least 18 years old."
+msgstr "A tartalom megtekintéséhez igazolnod kell, hogy betöltötted a 18. életévedet."
+
+#: includes/class-settings.php
+msgid "Warning! This content is intended for adult audiences only. By proceeding, you confirm that you are over 18 years of age."
+msgstr "Figyelem! Ez a tartalom kizárólag felnőtt közönségnek szól. A továbblépéssel megerősíted, hogy elmúltál 18 éves."
+
+#: includes/class-settings.php
+msgid "I am over 18"
+msgstr "Elmúltam 18 éves"
+
+#: includes/class-settings.php
+msgid "I am under 18"
+msgstr "Nem múltam el 18 éves"
+
+#: includes/class-settings.php
+msgid "Your age verification will be remembered for %d days."
+msgstr "Az életkor-ellenőrzés eredményét %d napig megjegyezzük."
+
+#: includes/class-settings.php
+msgid "Faery Age Gate"
+msgstr "Faery Age Gate"
+
+#: includes/class-settings.php
+msgid "🔞 Age Gate"
+msgstr "🔞 Korhatár kapu"
+
+#: includes/class-settings.php
+msgid "Global Age Gate"
+msgstr "Globális korhatár kapu"
+
+#: includes/class-settings.php
+msgid "Enable age gate for the entire website"
+msgstr "Korhatár kapu engedélyezése az egész weboldalra"
+
+#: includes/class-settings.php
+msgid "When enabled, visitors must verify their age before accessing ANY page on the site. This overrides individual post settings."
+msgstr "Ha engedélyezve van, a látogatóknak igazolniuk kell életkorukat BÁRMELY oldal elérése előtt. Ez felülírja az egyedi bejegyzés beállításokat."
+
+#: includes/class-settings.php
+msgid "General Settings"
+msgstr "Általános beállítások"
+
+#: includes/class-settings.php
+msgid "Configure basic age gate settings."
+msgstr "Az age gate alapvető beállításai."
+
+#: includes/class-settings.php
+msgid "Minimum Age"
+msgstr "Minimum életkor"
+
+#: includes/class-settings.php
+msgid "Cookie Duration (days)"
+msgstr "Cookie időtartam (nap)"
+
+#: includes/class-settings.php
+msgid "0 = session only"
+msgstr "0 = csak munkamenet"
+
+#: includes/class-settings.php
+msgid "Redirect URL on Deny"
+msgstr "Átirányítás URL elutasításkor"
+
+#: includes/class-settings.php
+msgid "Texts"
+msgstr "Szövegek"
+
+#: includes/class-settings.php
+msgid "Customize the texts shown on the age gate page."
+msgstr "Az age gate oldalon megjelenő szövegek testreszabása."
+
+#: includes/class-settings.php
+msgid "Title"
+msgstr "Cím"
+
+#: includes/class-settings.php
+msgid "Subtitle"
+msgstr "Alcím"
+
+#: includes/class-settings.php
+msgid "Warning Text"
+msgstr "Figyelmeztető szöveg"
+
+#: includes/class-settings.php
+msgid "Confirm Button"
+msgstr "Megerősítő gomb"
+
+#: includes/class-settings.php
+msgid "Deny Button"
+msgstr "Elutasító gomb"
+
+#: includes/class-settings.php
+msgid "Colors"
+msgstr "Színek"
+
+#: includes/class-settings.php
+msgid "Customize the colors of the default age gate template."
+msgstr "Az alapértelmezett age gate sablon színeinek testreszabása."
+
+#: includes/class-settings.php
+msgid "Background Color 1"
+msgstr "Háttérszín 1"
+
+#: includes/class-settings.php
+msgid "Background Color 2"
+msgstr "Háttérszín 2"
+
+#: includes/class-settings.php
+msgid "Accent Color (Buttons)"
+msgstr "Kiemelő szín (gombok)"
+
+#: includes/class-settings.php
+msgid "Elementor Template"
+msgstr "Elementor sablon"
+
+#: includes/class-settings.php
+msgid "Elementor is not active. Install Elementor to use custom templates."
+msgstr "Az Elementor nem aktív. Telepítsd az Elementort az egyedi sablonok használatához."
+
+#: includes/class-settings.php
+msgid "Select an Elementor template to use instead of the default age gate design."
+msgstr "Válassz egy Elementor sablont az alapértelmezett age gate design helyett."
+
+#: includes/class-settings.php
+msgid "Elementor is required for this feature."
+msgstr "Ehhez a funkcióhoz Elementor szükséges."
+
+#: includes/class-settings.php
+msgid "— Use default template —"
+msgstr "— Alapértelmezett sablon használata —"
+
+#: includes/class-settings.php
+msgid "Custom Template"
+msgstr "Egyedi sablon"
+
+#: includes/class-settings.php
+msgid "Create a template in Elementor > Templates, then select it here. Use the [fa_age_gate_form] shortcode for the buttons."
+msgstr "Készíts egy sablont az Elementor > Sablonok menüben, majd válaszd ki itt. Használd a [fa_age_gate_form] shortcode-ot a gombokhoz."
+
+#: includes/class-settings.php
+msgid "🔞 Faery Age Gate Settings"
+msgstr "🔞 Faery Age Gate beállítások"
+
+#: includes/class-settings.php
+msgid "Shortcodes"
+msgstr "Shortcode-ok"
+
+#: includes/class-settings.php
+msgid "Use these shortcodes in your Elementor template:"
+msgstr "Használd ezeket a shortcode-okat az Elementor sablonodban:"
+
+#: includes/class-settings.php
+msgid "Displays both confirm and deny buttons"
+msgstr "Mindkét gombot megjeleníti (megerősítés és elutasítás)"
+
+#: includes/class-settings.php
+msgid "Displays only the confirm button"
+msgstr "Csak a megerősítő gombot jeleníti meg"
+
+#: includes/class-settings.php
+msgid "Displays only the deny button"
+msgstr "Csak az elutasító gombot jeleníti meg"
+
+#: includes/class-meta-box.php
+msgid "🔞 Age Rating"
+msgstr "🔞 Korhatár besorolás"
+
+#: includes/class-meta-box.php
+msgid "This is 18+ content"
+msgstr "Ez 18+ tartalom"
+
+#: includes/class-meta-box.php
+msgid "If checked, visitors can only see the content after age verification."
+msgstr "Ha bejelölöd, a látogatók csak életkor-ellenőrzés után láthatják a tartalmat."
+
+#: includes/class-meta-box.php
+msgid "Security check failed."
+msgstr "Biztonsági ellenőrzés sikertelen."
+
+#: includes/class-meta-box.php
+msgid "Error"
+msgstr "Hiba"
+
+#: includes/class-age-gate.php
+msgid "This content is for adults only."
+msgstr "Ez a tartalom csak felnőtteknek szól."
+
+#: includes/class-age-gate.php
+msgid "18+ Content"
+msgstr "18+ tartalom"
+
+#: templates/age-gate.php
+msgid "Warning"
+msgstr "Figyelmeztetés"
+
+#: includes/widgets/class-age-gate-widget.php
+msgid "Age Gate Form"
+msgstr "Age Gate űrlap"
+
+#: includes/widgets/class-age-gate-widget.php
+msgid "Content"
+msgstr "Tartalom"
+
+#: includes/widgets/class-age-gate-widget.php
+msgid "Show Confirm Button"
+msgstr "Megerősítő gomb megjelenítése"
+
+#: includes/widgets/class-age-gate-widget.php
+msgid "Yes"
+msgstr "Igen"
+
+#: includes/widgets/class-age-gate-widget.php
+msgid "No"
+msgstr "Nem"
+
+#: includes/widgets/class-age-gate-widget.php
+msgid "Confirm Button Text"
+msgstr "Megerősítő gomb szövege"
+
+#: includes/widgets/class-age-gate-widget.php
+msgid "Show Deny Button"
+msgstr "Elutasító gomb megjelenítése"
+
+#: includes/widgets/class-age-gate-widget.php
+msgid "Deny Button Text"
+msgstr "Elutasító gomb szövege"
+
+#: includes/widgets/class-age-gate-widget.php
+msgid "Layout"
+msgstr "Elrendezés"
+
+#: includes/widgets/class-age-gate-widget.php
+msgid "Vertical"
+msgstr "Függőleges"
+
+#: includes/widgets/class-age-gate-widget.php
+msgid "Horizontal"
+msgstr "Vízszintes"
+
+#: includes/widgets/class-age-gate-widget.php
+msgid "Background Color"
+msgstr "Háttérszín"
+
+#: includes/widgets/class-age-gate-widget.php
+msgid "Text Color"
+msgstr "Szövegszín"
+
+#: includes/widgets/class-age-gate-widget.php
+msgid "Padding"
+msgstr "Belső margó"
+
+#: includes/widgets/class-age-gate-widget.php
+msgid "Border Radius"
+msgstr "Sarok lekerekítés"
+
+#: includes/widgets/class-age-gate-widget.php
+msgid "Age Gate Form - This will only appear on age-restricted pages."
+msgstr "Age Gate űrlap - Ez csak korhatáros oldalakon jelenik meg."

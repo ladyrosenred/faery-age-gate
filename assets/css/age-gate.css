@@ -1,0 +1,93 @@
+/**
+ * Faery Age Gate - Frontend stílusok
+ * 
+ * Ez a CSS fájl az age gate oldalhoz tartozik.
+ * A kritikus stílusok inline vannak a sablonban a gyors betöltés érdekében,
+ * ez a fájl további finomításokhoz használható.
+ */
+
+/* Animációk */
+@keyframes fa-fade-in {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fa-pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+.fa-age-gate-container {
+    animation: fa-fade-in 0.5s ease-out;
+}
+
+.fa-age-gate-icon {
+    animation: fa-pulse 2s ease-in-out infinite;
+}
+
+/* Focus stílusok akadálymentességhez */
+.fa-age-gate-btn:focus {
+    outline: 2px solid #a855f7;
+    outline-offset: 2px;
+}
+
+.fa-age-gate-btn:focus-visible {
+    outline: 2px solid #a855f7;
+    outline-offset: 2px;
+}
+
+/* Nyomtatási stílusok */
+@media print {
+    .fa-age-gate-body {
+        background: #fff !important;
+        color: #000 !important;
+    }
+
+    .fa-age-gate-container {
+        box-shadow: none !important;
+        border: 1px solid #ccc !important;
+    }
+
+    .fa-age-gate-btn {
+        border: 1px solid #000 !important;
+    }
+}
+
+/* Reduced motion támogatás */
+@media (prefers-reduced-motion: reduce) {
+    .fa-age-gate-container,
+    .fa-age-gate-icon {
+        animation: none;
+    }
+
+    .fa-age-gate-btn {
+        transition: none;
+    }
+}
+
+/* Dark mode explicit támogatás (ha a body nem dark) */
+@media (prefers-color-scheme: dark) {
+    /* Az alap design már dark, itt nem kell változtatni */
+}
+
+/* Extra nagy képernyők */
+@media (min-width: 1200px) {
+    .fa-age-gate-container {
+        max-width: 520px;
+        padding: 56px;
+    }
+
+    .fa-age-gate-title {
+        font-size: 32px;
+    }
+}

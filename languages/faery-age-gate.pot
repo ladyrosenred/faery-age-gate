@@ -1,0 +1,280 @@
+# Faery Age Gate - Translation Template
+# Copyright (C) 2024 Faery
+# This file is distributed under the GPL v2 or later.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Faery Age Gate 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-01 00:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: includes/class-settings.php
+msgid "Age-restricted content"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "To view this content, you must verify that you are at least 18 years old."
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Warning! This content is intended for adult audiences only. By proceeding, you confirm that you are over 18 years of age."
+msgstr ""
+
+#: includes/class-settings.php
+msgid "I am over 18"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "I am under 18"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Your age verification will be remembered for %d days."
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Faery Age Gate"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "🔞 Age Gate"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Global Age Gate"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Enable age gate for the entire website"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "When enabled, visitors must verify their age before accessing ANY page on the site. This overrides individual post settings."
+msgstr ""
+
+#: includes/class-settings.php
+msgid "General Settings"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Configure basic age gate settings."
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Minimum Age"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Cookie Duration (days)"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "0 = session only"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Redirect URL on Deny"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Texts"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Customize the texts shown on the age gate page."
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Title"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Subtitle"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Warning Text"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Confirm Button"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Deny Button"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Colors"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Customize the colors of the default age gate template."
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Background Color 1"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Background Color 2"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Accent Color (Buttons)"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Elementor Template"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Elementor is not active. Install Elementor to use custom templates."
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Select an Elementor template to use instead of the default age gate design."
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Elementor is required for this feature."
+msgstr ""
+
+#: includes/class-settings.php
+msgid "— Use default template —"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Custom Template"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Create a template in Elementor > Templates, then select it here. Use the [fa_age_gate_form] shortcode for the buttons."
+msgstr ""
+
+#: includes/class-settings.php
+msgid "🔞 Faery Age Gate Settings"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Shortcodes"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Use these shortcodes in your Elementor template:"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Displays both confirm and deny buttons"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Displays only the confirm button"
+msgstr ""
+
+#: includes/class-settings.php
+msgid "Displays only the deny button"
+msgstr ""
+
+#: includes/class-meta-box.php
+msgid "🔞 Age Rating"
+msgstr ""
+
+#: includes/class-meta-box.php
+msgid "This is 18+ content"
+msgstr ""
+
+#: includes/class-meta-box.php
+msgid "If checked, visitors can only see the content after age verification."
+msgstr ""
+
+#: includes/class-meta-box.php
+msgid "Security check failed."
+msgstr ""
+
+#: includes/class-meta-box.php
+msgid "Error"
+msgstr ""
+
+#: includes/class-age-gate.php
+msgid "This content is for adults only."
+msgstr ""
+
+#: includes/class-age-gate.php
+msgid "18+ Content"
+msgstr ""
+
+#: templates/age-gate.php
+msgid "Warning"
+msgstr ""
+
+#: includes/widgets/class-age-gate-widget.php
+msgid "Age Gate Form"
+msgstr ""
+
+#: includes/widgets/class-age-gate-widget.php
+msgid "Content"
+msgstr ""
+
+#: includes/widgets/class-age-gate-widget.php
+msgid "Show Confirm Button"
+msgstr ""
+
+#: includes/widgets/class-age-gate-widget.php
+msgid "Yes"
+msgstr ""
+
+#: includes/widgets/class-age-gate-widget.php
+msgid "No"
+msgstr ""
+
+#: includes/widgets/class-age-gate-widget.php
+msgid "Confirm Button Text"
+msgstr ""
+
+#: includes/widgets/class-age-gate-widget.php
+msgid "Show Deny Button"
+msgstr ""
+
+#: includes/widgets/class-age-gate-widget.php
+msgid "Deny Button Text"
+msgstr ""
+
+#: includes/widgets/class-age-gate-widget.php
+msgid "Layout"
+msgstr ""
+
+#: includes/widgets/class-age-gate-widget.php
+msgid "Vertical"
+msgstr ""
+
+#: includes/widgets/class-age-gate-widget.php
+msgid "Horizontal"
+msgstr ""
+
+#: includes/widgets/class-age-gate-widget.php
+msgid "Background Color"
+msgstr ""
+
+#: includes/widgets/class-age-gate-widget.php
+msgid "Text Color"
+msgstr ""
+
+#: includes/widgets/class-age-gate-widget.php
+msgid "Padding"
+msgstr ""
+
+#: includes/widgets/class-age-gate-widget.php
+msgid "Border Radius"
+msgstr ""
+
+#: includes/widgets/class-age-gate-widget.php
+msgid "Age Gate Form - This will only appear on age-restricted pages."
+msgstr ""
