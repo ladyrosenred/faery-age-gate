@@ -107,6 +107,23 @@ class FA_Age_Gate {
             return;
         }
 
+        // Elementor szerkesztő és preview módban ne fusson
+        if ( ! empty( $_GET['elementor-preview'] ) || 
+             ! empty( $_GET['elementor_library'] ) || 
+             ( ! empty( $_GET['action'] ) && 'elementor' === $_GET['action'] ) ) {
+            return;
+        }
+
+        // Elementor szerkesztő módban ne fusson (ha már inicializálódott)
+        if ( defined( 'ELEMENTOR_VERSION' ) ) {
+            if ( \Elementor\Plugin::$instance->preview->is_preview_mode() ) {
+                return;
+            }
+            if ( isset( \Elementor\Plugin::$instance->editor ) && \Elementor\Plugin::$instance->editor->is_edit_mode() ) {
+                return;
+            }
+        }
+
         // Ha már van cookie, engedjük tovább
         if ( $this->has_age_cookie() ) {
             return;

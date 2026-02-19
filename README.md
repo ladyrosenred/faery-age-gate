@@ -126,7 +126,18 @@ faery-age-gate/
 - **Érvényesség:** Beállítható (alapértelmezett: 30 nap, 0 = session)
 - **Beállítások:** `httponly`, `samesite=Lax`, `secure` (SSL esetén)
 
-## 🚀 Tervezett fejlesztések
+## � Changelog
+
+### 1.0.1 - 2026-02-19
+**Bugfix:**
+- Javítva: Elementor szerkesztő hozzáférés globális age gate mód esetén
+  - Korábban globális védelem mellett nem lehetett Elementorral szerkeszteni az oldalakat
+  - Hozzáadva `is_edit_mode()` ellenőrzés a `maybe_show_age_gate()` függvényhez
+
+### 1.0.0 - 2026-02-19
+- Kezdeti kiadás
+
+## �🚀 Tervezett fejlesztések
 
 - [ ] Több korhatár támogatása (16+, 18+, 21+)
 - [ ] Kategória alapú védelem

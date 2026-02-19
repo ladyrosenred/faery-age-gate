@@ -3,7 +3,7 @@
  * Plugin Name: Faery Age Gate
  * Plugin URI: https://in-spiration.hu
  * Description: 18+ tartalmak védelme age gate-tel. A védett cikkek tartalma csak életkor-ellenőrzés után látható.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Requires at least: 5.0
  * Requires PHP: 7.4
  * Author: Web in Spiration
@@ -30,7 +30,7 @@ if ( version_compare( PHP_VERSION, '7.4', '<' ) ) {
 }
 
 // Plugin konstansok
-define( 'FA_AGE_GATE_VERSION', '1.0.0' );
+define( 'FA_AGE_GATE_VERSION', '1.0.1' );
 define( 'FA_AGE_GATE_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'FA_AGE_GATE_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
 
